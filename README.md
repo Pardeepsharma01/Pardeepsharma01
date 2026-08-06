@@ -27,7 +27,7 @@ const pardeep = {
   experience: "2+ Years",
   location: "Yamuna Nagar, Haryana, India",
   
-  currentlyLearning: ["Next.js ", "Web Animations API", "Framer Motion"],
+  currentlyLearning: ["Node.js "],
   
   passions: ["Clean UI", "Performance Optimization", "Accessible Web"],
   
