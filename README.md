@@ -82,7 +82,7 @@ const pardeep = {
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pardeepsharma01&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117"/>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=pardeepsharma01&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pardeepsharma01&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117"/>
 
 </div>
@@ -96,7 +96,7 @@ const pardeep = {
 ---
 
 
-
+<!--
 ## 📈 Contribution Activity
 
 <div align="center">
@@ -114,7 +114,7 @@ const pardeep = {
 [![trophy](https://github-profile-trophy.vercel.app/?username=pardeepsharma01&theme=tokyonight&no-frame=true&row=1&column=6)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
-
+-->
 ---
 
 ## 📚 Currently Learning
